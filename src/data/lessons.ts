@@ -9,6 +9,7 @@ export type Lesson = {
   success: string[];
   issue: string;
   reflection: string;
+  reference?: { label: string; url: string };
 };
 
 export const lessons: Lesson[] = [
@@ -74,6 +75,19 @@ export const lessons: Lesson[] = [
   },
   {
     number: '06',
+    slug: 'personalize-your-agent',
+    title: 'Personalize your agent',
+    description: 'Shape your agent’s voice, identity, and working context so it becomes a collaborator you can understand and direct.',
+    mission: 'Create a small personality and user-context brief for your OpenClaw agent. Test how the instructions change its responses, then decide which parts belong in its lasting workspace files.',
+    why: 'OpenClaw gives you unusually direct control over the agent’s behavior. Its workspace can hold files such as SOUL.md for voice and USER.md for stable preferences, so personality becomes something you can inspect, revise, and version instead of a mystery setting. For comparison, Meta Muse is another personal AI agent with built-in personality and memory controls, but OpenClaw exposes more of the underlying workspace and instruction layer to you.',
+    steps: ['Read the agent’s existing identity and instruction files before changing them.', 'Write three concrete traits you want the agent to show and three behaviors you want it to avoid.', 'Add a small, non-sensitive user preference that would genuinely improve collaboration.', 'Ask the agent to explain which file each instruction belongs in and why.', 'Test the same prompt before and after the change.', 'Review the diff, remove anything vague or private, and keep the version you can defend.'],
+    success: ['You can explain the difference between identity, personality, user preferences, and memory.', 'You made one intentional change to the agent’s behavior.', 'You tested the change with an example instead of assuming it worked.', 'You did not put secrets or sensitive personal information in the workspace.'],
+    issue: 'The agent sounds different once, then forgets the change. Check whether the instruction was saved in the right workspace file and whether it is concrete enough to guide behavior.',
+    reflection: 'What should your agent understand about how you work, and what should remain private or changeable?',
+    reference: { label: 'Compare with Meta Muse’s personality and memory controls ↗', url: 'https://www.meta.com/help/artificial-intelligence/995796179982326/' }
+  },
+  {
+    number: '07',
     slug: 'configure-model',
     title: 'Configure a model and evaluate its limits',
     description: 'Connect a model, then learn what it knows, what it guesses, and what it needs from you.',
@@ -85,7 +99,7 @@ export const lessons: Lesson[] = [
     reflection: 'What kind of mistake would matter most in your project?'
   },
   {
-    number: '07',
+    number: '08',
     slug: 'communication-channel',
     title: 'Connect a communication channel',
     description: 'Give your agent a way to receive requests and report work without losing control.',
@@ -97,7 +111,7 @@ export const lessons: Lesson[] = [
     reflection: 'What information does a helpful status update need to include?'
   },
   {
-    number: '08',
+    number: '09',
     slug: 'build-portfolio',
     title: 'Have the agent build your digital headquarters',
     description: 'Turn your project brief into a first portfolio version with the agent as implementation partner.',
@@ -109,7 +123,7 @@ export const lessons: Lesson[] = [
     reflection: 'What did the agent implement well, and where did your context matter most?'
   },
   {
-    number: '09',
+    number: '10',
     slug: 'test-and-issues',
     title: 'Test the work and create issues',
     description: 'Turn failures and feedback into clear work that an agent can help investigate.',
@@ -121,7 +135,7 @@ export const lessons: Lesson[] = [
     reflection: 'What did another person notice that you stopped seeing because you built the project?'
   },
   {
-    number: '10',
+    number: '11',
     slug: 'github-history',
     title: 'Use GitHub as a project memory',
     description: 'Save decisions, review agent changes, and recover from a version that made things worse.',
@@ -133,7 +147,7 @@ export const lessons: Lesson[] = [
     reflection: 'What would your project history teach a new collaborator?'
   },
   {
-    number: '11',
+    number: '12',
     slug: 'deploy-and-maintain',
     title: 'Deploy and maintain the project',
     description: 'Share the right version, monitor it, and make a plan for what happens after the camp ends.',
